@@ -1,14 +1,78 @@
-<html> <head>
-  <title>MY app</title>
-  <link rel="stylesheet"
-    href="style.css">
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neon Money Empire</title>
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>web programing</h1>
-  <p>HTML is <em> awsome!!!</em></p>
-  <img
-    src="https://tinyurl.com/4225uhzk"
-    alt="lightbulb off"
-    s
-    <script src="script.js"></script>
-</body> </html>
+
+<div class="background"></div>
+
+<div class="game">
+
+  <!-- LEFT -->
+  <div class="left">
+
+    <h1 class="title">NEON MONEY EMPIRE</h1>
+
+    <div class="money-box">
+      <div id="money">$0</div>
+      <div id="mps">$0/sec</div>
+    </div>
+
+    <button id="moneyButton" class="money-button">
+      <div class="money-icon">💵</div>
+
+      <div class="code code1">cash++;</div>
+      <div class="code code2">while(true){money++;}</div>
+      <div class="code code3">AI.makeProfit();</div>
+    </button>
+
+    <div class="stats">
+
+      <div class="card">
+        <h3>Total Clicks</h3>
+        <p id="clicks">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Money Per Click</h3>
+        <p id="mpc">1</p>
+      </div>
+
+      <div class="card">
+        <h3>Total Earned</h3>
+        <p id="earned">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Prestige Level</h3>
+        <p id="prestige">0</p>
+      </div>
+
+    </div>
+
+    <button id="prestigeBtn" class="prestige-btn">
+      PRESTIGE RESET
+    </button>
+
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+
+    <h2>⚡ UPGRADES</h2>
+
+    <div id="shop"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
